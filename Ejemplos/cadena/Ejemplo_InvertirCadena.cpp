@@ -16,6 +16,7 @@ int main() {
     }
     printf("\n");
 
+    // Imprimir el valor original
     for (int idx = 0 ; idx < longitudCadena; idx++) {
         printf("%c", str[idx]);
     }

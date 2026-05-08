@@ -1,10 +1,16 @@
 #include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
 
 #define MAX_SIZE 100
 
+int generarAleatorio(int min, int max) {
+    return rand() % (max - min + 1) + min;
+}
+
 void imprimirVector (int arg[], int length) {
     for (int n=0; n<length; ++n) {
-        printf("%d", arg[n]);
+        printf("%d ", arg[n]);
     }
     printf("\n");
 }
@@ -23,14 +29,17 @@ int main() {
         return 1; // Terminar el programa con error
     }
 
-    // Solicitar al usuario los elementos del vector
-    printf("Ingrese los elementos del vector:\n");
+    // Inicializar el generador de números aleatorios
+    srand(time(NULL));
+
+    // Generar elementos aleatorios del vector entre 0 y 100
+    printf("Generando elementos aleatorios del vector:\n");
     for (int i = 0; i < n; i++) {
-        printf("Elemento %d: ", i + 1);
-        scanf("%d", &vector[i]);
+        vector[i] = generarAleatorio(0, 100); // Números aleatorios entre 0 y 100
+        printf("Elemento %d: %d\n", i + 1, vector[i]);
     }
 
-    // Imprimir el vector ingresado
+    // Imprimir el vector generado
     imprimirVector (vector, n);
 
 

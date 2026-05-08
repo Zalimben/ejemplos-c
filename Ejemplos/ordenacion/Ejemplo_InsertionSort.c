@@ -3,20 +3,21 @@
 // Función para ordenar un vector utilizando el algoritmo de inserción
 void insertionSort(int arr[], int n)
 {
-    int i, key, j;
-    for (i = 1; i < n; i++)
+    int idx, temp;
+    int key;
+    for (idx = 1; idx < n; idx++)
     {
-        key = arr[i];
-        j = i - 1;
+        key = arr[idx];
+        temp = idx - 1;
 
         /* Mover los elementos del subarreglo arr[0..i-1] que son mayores que
         el valor de la llave, a una posición adelante de su posición actual */
-        while (j >= 0 && arr[j] > key)
+        while (temp >= 0 && arr[temp] > key)
         {
-            arr[j + 1] = arr[j];
-            j = j - 1;
+            arr[temp + 1] = arr[temp];
+            temp = temp - 1;
         }
-        arr[j + 1] = key;
+        arr[temp + 1] = key;
     }
 }
 

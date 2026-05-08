@@ -10,12 +10,13 @@ int main() {
     // Leer una cadena del usuario
     printf("Ingrese una frase: ");
     fgets(texto, sizeof(texto), stdin);
-    printf("Texto en mayusculas: %s", texto);
+    printf("Texto original: %s", texto);
 
     // Convertir a mayúsculas
     for (int idx = 0; texto[idx] != '\0'; idx++) {
         texto[idx] = toupper(texto[idx]);
     }
+    printf("Texto en mayusculas: %s", texto);
 
     // Convertir a minúsculas
     for (int idx = 0; texto[idx] != '\0'; idx++) {

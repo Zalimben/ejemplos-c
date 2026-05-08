@@ -7,28 +7,33 @@ que se leen por teclado
 #include <stdio.h>
 
 // Prototipos
-// tipoDeDatoRetorna nombreMetodo (tipoData param)
+// tipoDeDatoRetorna nombreMetodo (tipoData param...)
 int suma ( int nro1, int nro2 );
 void imprimirCadena(char * frase);
 void imprimirNro(int nro);
 
 /*
-* Función SUMA, recibe dos parámetros enteros
+* Funciï¿½n SUMA, recibe dos parï¿½metros enteros
 */
 int suma ( int a, int b ) {
     return a+b;
 }
 
+int mult(int nroA, int nroB)
+{
+	return nroA*nroB;
+}
+
 
 /*
-* Proceso imprimir, recibe un parámetro cadena para imprimir
+* Proceso imprimir, recibe un parï¿½metro cadena para imprimir
 */
 void imprimirCadena(char * cadena) {
 	printf("%s", cadena);
 }
 
 /*
-* Proceso imprimir, recibe un parámetro entero para imprimir
+* Proceso imprimir, recibe un parï¿½metro entero para imprimir
 */
 void imprimirNro(int nro) {
 	printf("%d\n", nro);

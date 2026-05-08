@@ -2,11 +2,11 @@
 
 
 int main() {
-	char s[8] = "algo";
+	char text[8] = "algo";
 	
 	int l = 0;
    	while ( l < 8) {
-   		printf("%c", s[l]);		
+   		printf("%c", text[l]);
    		l++;
 	} 
    	return 0;

@@ -19,4 +19,14 @@ int main() {
     if (isspace(caracter)) {
         printf("Es un espacio.\n");
     }
+
+    if (islower(caracter))
+    {
+        printf("Es una letra en min.\n");
+    }
+
+    if (isupper(caracter))
+    {
+        printf("Es una letra en may.\n");
+    }
 }
