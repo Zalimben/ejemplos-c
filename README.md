@@ -5,10 +5,17 @@ Estos ejemplos están diseñados para ilustrar conceptos fundamentales de la pro
 
 Son útiles para estudiantes de programación o para referencia rápida.
 
+Al mismo tiempo, incluye ejemplos básicos de gestión de procesos en lenguaje de C, ejemplos diseñados para comprender la creación, comunicación y destrucción de procesos en los Sistemas Operativos basados en GNU/Linux.
+
 ## Estructura del Repositorio
 
-### Carpeta `Ejemplos/`
+### Carpeta `Ejemplos de Programción/`
 Contiene ejemplos organizados por temas.
+
+### Carpeta `Ejemplos de Gestion de Procesos/`
+Contiene ejemplos de gestión de procesos.
+
+## Como Usar
 
 ### Requisitos
 - Compilador de C: `gcc`
@@ -36,5 +43,4 @@ Nota: Algunos archivos pueden requerir entrada desde el teclado. Asegúrate de p
 
 ## Contribuciones
 Si deseas contribuir con más ejemplos o mejoras, por favor crea un pull request o abre un issue en el repositorio.
-
 
