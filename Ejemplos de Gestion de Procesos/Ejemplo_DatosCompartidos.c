@@ -14,22 +14,24 @@ int main() {
             printf("\nNo he podido crear el proceso hijo");
             break;
         case 0:
-            idx = 0;
-            printf("\nSoy el hijo, mi PID es %d y mi variable i (inicialmente a %d) es par", getpid());
+            idx = 100;
+            printf("\nSoy el hijo, mi PID es %d y mi variable idx (inicialmente a %d)", getpid());
+            int numHijo = 100;
             for (jdx = 0; jdx < 5; jdx++) {
                 idx++;
                 idx++;
-                printf("\nSoy el hijo, mi variable i es %d", idx);
+                printf("\nSoy el hijo, mi variable idx es %d", idx);
             };
+            printf("\nSoy el hijo, mi variable de numHijo es %d", numHijo);
             break;
         default:
-            idx = 1;
-            printf("\nSoy el padre, mi PID es %d y mi variable i (inicialmente a %d) es impar", getpid());
+            printf("\nSoy el padre, mi PID es %d y mi variable idx (inicialmente a %d)", getpid());
             for (jdx = 0; jdx < 5; jdx++) {
                 idx++;
                 idx++;
-                printf("\nSoy el padre, mi variable i es %d", idx);
+                printf("\nSoy el padre, mi variable idx es %d", idx);
             }
+            printf("\nSoy el padre, mi variable de numHijo es %d", numHijo);
     }
     printf("\nFinal de ejecucion de %d\n", getpid());
     exit(0);

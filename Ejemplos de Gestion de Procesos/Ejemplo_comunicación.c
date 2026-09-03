@@ -6,15 +6,16 @@
 #define VUELTAS 10000000000LL
 
 void hijo(int sig) {
-    printf("\t- ¡Padre! ¿Qué haces?\n");
+    printf("\tIsaac: ¡Padre! ¿Qué haces?\n");
     printf("\t  AAAhhhhhhhh...");
     printf("\n");
+    // getppid() -> id del proceso padre
     kill(getppid(), SIGUSR1);
     exit(0);
 }
 
 void padre(int sig) {
-    printf("\t- ¡Hijo! ¿Qué he hecho?\n");
+    printf("\tAbraham: ¡Hijo! ¿Qué he hecho?\n");
     printf("\t  Noooooooooo...");
     printf("\n");
     exit(0);
@@ -36,9 +37,10 @@ int main(void) {
         default:
             printf("Soy Abraham, mi PID es %d y el PID de mi hijo es %d. \n", getpid(), proceso);
             signal(SIGUSR1, padre);
-            sleep(1); //suspende el proceso 1 segundo.
-            printf("\n\t- Voy a matar a mi hijo.\n");
-            sleep(15); //suspende el proceso 15 segundos.
+            sleep(5); //suspende el proceso 1 segundo.
+            printf("\n\tAbraham: Voy a matar a mi hijo.\n");
+            sleep(5); //suspende el proceso 15 segundos.
+            // proceso = id del proceso hijo
             kill(proceso, SIGUSR1);
             for (i=0; i<VUELTAS; i++);
     }

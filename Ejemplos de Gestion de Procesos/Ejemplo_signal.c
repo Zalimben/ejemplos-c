@@ -8,6 +8,7 @@ void confirmar(int sig) {
     write(1, "Quiere terminar? (s/n):", 24);
     read(0, resp, 100);
     if (resp[0]=='s') {
+        printf("Ejecución finalizada!");
         exit(0);
     }
 }
